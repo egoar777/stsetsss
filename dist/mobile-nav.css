@@ -1,0 +1,95 @@
+.mobile-nav-toggle {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .shop-nav:has(.mobile-nav-toggle:not([hidden])) {
+    grid-template-columns: 1fr auto;
+  }
+  .mobile-nav-toggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+  }
+  .mobile-nav-toggle span,
+  .mobile-nav-toggle span::before,
+  .mobile-nav-toggle span::after {
+    grid-area: 1 / 1;
+    width: 20px;
+    height: 2px;
+    background: currentColor;
+  }
+  .mobile-nav-toggle span {
+    display: grid;
+    place-items: center;
+  }
+  .mobile-nav-toggle span::before,
+  .mobile-nav-toggle span::after {
+    content: '';
+  }
+  .mobile-nav-toggle span::before {
+    transform: translateY(-6px);
+  }
+  .mobile-nav-toggle span::after {
+    transform: translateY(6px);
+  }
+  .mobile-nav-toggle[aria-expanded='true'] span {
+    background: transparent;
+  }
+  .mobile-nav-toggle[aria-expanded='true'] span::before {
+    transform: rotate(45deg);
+  }
+  .mobile-nav-toggle[aria-expanded='true'] span::after {
+    transform: rotate(-45deg);
+  }
+
+  .mobile-nav-toggle:not([hidden]) ~ .mobile-nav-links {
+    display: grid;
+    position: absolute;
+    inset: 100% 0 auto;
+    gap: 0;
+    padding: 4px var(--shop-gutter, var(--gutter, 20px)) 8px;
+    background-color: var(--shop-header-background);
+    -webkit-backdrop-filter: var(--shop-header-blur);
+    backdrop-filter: var(--shop-header-blur);
+    border-block: 1px solid rgb(255 255 255 / 0.25);
+  }
+  .mobile-nav-toggle[aria-expanded='false']:not([hidden]) ~ .mobile-nav-links {
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .mobile-nav-toggle:not([hidden]) ~ .mobile-nav-links a {
+    display: flex;
+    align-items: center;
+    justify-self: stretch;
+    min-height: 48px;
+    font-size: 15px;
+  }
+  .mobile-nav-toggle:not([hidden]) ~ .mobile-nav-links a + a {
+    border-top: 1px solid rgb(255 255 255 / 0.16);
+  }
+  .mobile-nav-links a:focus-visible,
+  .mobile-nav-toggle:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
+@media (max-width: 700px) and (prefers-reduced-motion: no-preference) {
+  .mobile-nav-toggle:not([hidden]) ~ .mobile-nav-links {
+    clip-path: inset(0);
+    transition:
+      clip-path 220ms ease,
+      visibility 220ms;
+  }
+  .mobile-nav-toggle[aria-expanded='false']:not([hidden]) ~ .mobile-nav-links {
+    clip-path: inset(0 0 100% 0);
+  }
+  .mobile-nav-toggle span {
+    transition: background-color 180ms ease;
+  }
+  .mobile-nav-toggle span::before,
+  .mobile-nav-toggle span::after {
+    transition: transform 180ms ease;
+  }
+}

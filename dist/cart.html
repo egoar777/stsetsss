@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#352525" />
+    <meta name="description" content="stsetsss — одежда и аксессуары." />
+    <title>Корзина · stsetsss</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="shop.css?v=090c3cb9" />
+    <script src="catalog-data.js" defer></script>
+    <script src="store.js" defer></script>
+    <link rel="stylesheet" href="mobile-nav.css" />
+    <script src="mobile-nav.js" defer></script>
+  </head>
+  <body>
+    <p class="shop-announcement">ВАШ КАЖДЫЙ ДЕНЬ. ВАШ СТИЛЬ.  —  ОДЕЖДА НА ЗАКАЗ, СОЗДАННАЯ ДЛЯ ВАС.</p>
+    <header class="shop-header">
+      <nav class="shop-nav shop-wrap" aria-label="Главная навигация">
+        <a class="shop-logo" href="index.html" aria-label="stsetsss, главная">stsetsss</a>
+        <button
+          class="mobile-nav-toggle"
+          type="button"
+          aria-label="Открыть меню"
+          aria-controls="main-nav-links"
+          aria-expanded="false"
+          hidden
+        >
+          <span aria-hidden="true"></span>
+        </button>
+        <div class="shop-nav-links mobile-nav-links" id="main-nav-links">
+          <a href="catalog.html">Shop</a>
+          <a href="index.html#customize">Customize</a>
+          <a href="index.html#story">Our story</a>
+        </div>
+        <a class="shop-bag" href="#cart" aria-current="page">корзина</a>
+      </nav>
+    </header>
+    <main id="cart" class="shop-wrap shop-cart">
+      <p class="shop-kicker">ВАШ ВЫБОР</p>
+      <h1 class="shop-title">Корзина</h1>
+      <p class="shop-intro">Ваш выбор, ваш стиль.</p>
+      <div class="shop-cart-grid">
+        <div>
+          <div class="shop-cart-columns" hidden>
+            <span>ТОВАР</span><span>КОЛИЧЕСТВО</span><span>ИТОГО</span>
+          </div>
+          <div id="cart-rows" aria-live="polite"></div>
+          <p id="cart-empty">Корзина пуста</p>
+        </div>
+        <aside class="order-summary" hidden>
+          <h2>Ваш заказ</h2>
+          <dl>
+            <div>
+              <dt>Промежуточный итог</dt>
+              <dd data-cart-total>$0</dd>
+            </div>
+            <div>
+              <dt>Доставка</dt>
+              <dd>—</dd>
+            </div>
+            <div class="shop-total">
+              <dt>Итого</dt>
+              <dd data-cart-total>$0</dd>
+            </div>
+          </dl>
+          <button class="shop-action" type="button" data-checkout aria-describedby="checkout-status">Об оформлении</button>
+          <p id="checkout-status">Приём заказов пока недоступен.</p>
+        </aside>
+      </div>
+      <a class="cart-continue" href="catalog.html">←  Продолжить покупки</a>
+      <template id="cart-lana-del-rey-hoodie">
+        <article class="shop-cart-row">
+          <a class="shop-cart-photo" href="lana-del-rey-hoodie.html"
+            ><img
+              src="assets/497addf4cd91522de8e53e85f80a2afc24421ed0.jpg"
+              alt="Lana Del Rey hoodie"
+              loading="lazy"
+              decoding="async"
+          /></a>
+          <div class="shop-cart-details">
+            <a class="shop-cart-name" href="lana-del-rey-hoodie.html">Lana Del Rey hoodie</a>
+            <p>Плотный хлопок - Свободный крой</p>
+            <p data-cart-option>Размер: M / Черный</p>
+            <p>$38 за шт.</p>
+            <div class="shop-quantity">
+              <button type="button" data-quantity="-1" aria-label="Уменьшить количество">−</button>
+              <span data-count>1</span>
+              <button type="button" data-quantity="1" aria-label="Увеличить количество">+</button>
+            </div>
+          </div>
+          <p class="shop-price" data-item-total>$38</p>
+        </article>
+      </template>
+      <template id="cart-kai-angel-shirt">
+        <article class="shop-cart-row">
+          <a class="shop-cart-photo" href="kai-angel-shirt.html"
+            ><img
+              src="assets/095f64c5c4675c707ace268ab18d81dc63e761e1.jpg"
+              alt="kai angel shirt"
+              loading="lazy"
+              decoding="async"
+          /></a>
+          <div class="shop-cart-details">
+            <a class="shop-cart-name" href="kai-angel-shirt.html">kai angel shirt</a>
+            <p>Свободный крой</p>
+            <p data-cart-option>Размер: M / Белый</p>
+            <p>$78 за шт.</p>
+            <div class="shop-quantity">
+              <button type="button" data-quantity="-1" aria-label="Уменьшить количество">−</button>
+              <span data-count>0</span>
+              <button type="button" data-quantity="1" aria-label="Увеличить количество">+</button>
+            </div>
+          </div>
+          <p class="shop-price" data-item-total>$0</p>
+        </article>
+      </template>
+      <template id="cart-no-fashion-shirt">
+        <article class="shop-cart-row">
+          <a class="shop-cart-photo" href="no-fashion-shirt.html"
+            ><img
+              src="assets/a44b5ef5ae427c7cbc80538907c3b831e998f606.jpg"
+              alt="no fashion shirt"
+              loading="lazy"
+              decoding="async"
+          /></a>
+          <div class="shop-cart-details">
+            <a class="shop-cart-name" href="no-fashion-shirt.html">no fashion shirt</a>
+            <p>Хлопковый твил - Для многослойных образов</p>
+            <p data-cart-option>Размер: M / Белый</p>
+            <p>$92 за шт.</p>
+            <div class="shop-quantity">
+              <button type="button" data-quantity="-1" aria-label="Уменьшить количество">−</button>
+              <span data-count>0</span>
+              <button type="button" data-quantity="1" aria-label="Увеличить количество">+</button>
+            </div>
+          </div>
+          <p class="shop-price" data-item-total>$0</p>
+        </article>
+      </template>
+      <template id="cart-after-hours-shirt">
+        <article class="shop-cart-row">
+          <a class="shop-cart-photo" href="after-hours-shirt.html"
+            ><img
+              src="assets/4063302b48ca62480a0351be29da1e42469ac4ec.jpg"
+              alt="after hours shirt"
+              loading="lazy"
+              decoding="async"
+          /></a>
+          <div class="shop-cart-details">
+            <a class="shop-cart-name" href="after-hours-shirt.html">after hours shirt</a>
+            <p>Плотный хлопок - Свободный крой</p>
+            <p data-cart-option>Размер: M / Белый</p>
+            <p>$42 за шт.</p>
+            <div class="shop-quantity">
+              <button type="button" data-quantity="-1" aria-label="Уменьшить количество">−</button>
+              <span data-count>0</span>
+              <button type="button" data-quantity="1" aria-label="Увеличить количество">+</button>
+            </div>
+          </div>
+          <p class="shop-price" data-item-total>$0</p>
+        </article>
+      </template>
+      <template id="cart-midnight-hoodie">
+        <article class="shop-cart-row">
+          <a class="shop-cart-photo" href="midnight-hoodie.html"
+            ><img
+              src="assets/7fca9f6d7931a5dc39d71a7817f8e2b9da2726bb.jpg"
+              alt="midnight hoodie"
+              loading="lazy"
+              decoding="async"
+          /></a>
+          <div class="shop-cart-details">
+            <a class="shop-cart-name" href="midnight-hoodie.html">midnight hoodie</a>
+            <p>Мягкий флис - Свободный крой</p>
+            <p data-cart-option>Размер: M / Черный</p>
+            <p>$68 за шт.</p>
+            <div class="shop-quantity">
+              <button type="button" data-quantity="-1" aria-label="Уменьшить количество">−</button>
+              <span data-count>0</span>
+              <button type="button" data-quantity="1" aria-label="Увеличить количество">+</button>
+            </div>
+          </div>
+          <p class="shop-price" data-item-total>$0</p>
+        </article>
+      </template>
+      <template id="cart-signature-hoodie">
+        <article class="shop-cart-row">
+          <a class="shop-cart-photo" href="signature-hoodie.html"
+            ><img
+              src="assets/9e252b6ea0ec3d6af4ae693a75265d1994bbe0a6.jpg"
+              alt="signature hoodie"
+              loading="lazy"
+              decoding="async"
+          /></a>
+          <div class="shop-cart-details">
+            <a class="shop-cart-name" href="signature-hoodie.html">signature hoodie</a>
+            <p>Плотный хлопок - Свободный крой</p>
+            <p data-cart-option>Размер: M / Серый</p>
+            <p>$72 за шт.</p>
+            <div class="shop-quantity">
+              <button type="button" data-quantity="-1" aria-label="Уменьшить количество">−</button>
+              <span data-count>0</span>
+              <button type="button" data-quantity="1" aria-label="Увеличить количество">+</button>
+            </div>
+          </div>
+          <p class="shop-price" data-item-total>$0</p>
+        </article>
+      </template>
+      <template id="cart-red-star-iphone-case">
+        <article class="shop-cart-row">
+          <a class="shop-cart-photo" href="red-star-iphone-case.html"
+            ><img
+              src="assets/dbb30c9a2a09117f62b7ac7d46d226d76463c6fe.jpg"
+              alt="red star iphone case"
+              loading="lazy"
+              decoding="async"
+          /></a>
+          <div class="shop-cart-details">
+            <a class="shop-cart-name" href="red-star-iphone-case.html">red star iphone case</a>
+            <p>Матовое покрытие</p>
+            <p data-cart-option>Модель: iPhone 16</p>
+            <p>$24 за шт.</p>
+            <div class="shop-quantity">
+              <button type="button" data-quantity="-1" aria-label="Уменьшить количество">−</button>
+              <span data-count>1</span>
+              <button type="button" data-quantity="1" aria-label="Увеличить количество">+</button>
+            </div>
+          </div>
+          <p class="shop-price" data-item-total>$24</p>
+        </article>
+      </template>
+      <template id="cart-no-signal-iphone-case">
+        <article class="shop-cart-row">
+          <a class="shop-cart-photo" href="no-signal-iphone-case.html"
+            ><img
+              src="assets/c86369f8f9ba9be1bf9a9a405ce80b126fbbb556.jpg"
+              alt="no signal iphone case"
+              loading="lazy"
+              decoding="async"
+          /></a>
+          <div class="shop-cart-details">
+            <a class="shop-cart-name" href="no-signal-iphone-case.html">no signal iphone case</a>
+            <p>Матовое покрытие</p>
+            <p data-cart-option>Модель: iPhone 16</p>
+            <p>$24 за шт.</p>
+            <div class="shop-quantity">
+              <button type="button" data-quantity="-1" aria-label="Уменьшить количество">−</button>
+              <span data-count>0</span>
+              <button type="button" data-quantity="1" aria-label="Увеличить количество">+</button>
+            </div>
+          </div>
+          <p class="shop-price" data-item-total>$0</p>
+        </article>
+      </template>
+      <template id="cart-chrome-heart-iphone-case">
+        <article class="shop-cart-row">
+          <a class="shop-cart-photo" href="chrome-heart-iphone-case.html"
+            ><img
+              src="assets/18f1ddd7ab87aed0c2aedb1c40328fd38bf5d54e.jpg"
+              alt="chrome heart iphone case"
+              loading="lazy"
+              decoding="async"
+          /></a>
+          <div class="shop-cart-details">
+            <a class="shop-cart-name" href="chrome-heart-iphone-case.html">chrome heart iphone case</a>
+            <p>Глянцевое покрытие</p>
+            <p data-cart-option>Модель: iPhone 16</p>
+            <p>$28 за шт.</p>
+            <div class="shop-quantity">
+              <button type="button" data-quantity="-1" aria-label="Уменьшить количество">−</button>
+              <span data-count>0</span>
+              <button type="button" data-quantity="1" aria-label="Увеличить количество">+</button>
+            </div>
+          </div>
+          <p class="shop-price" data-item-total>$0</p>
+        </article>
+      </template>
+    </main>
+    <div class="shop-footer">
+      <div class="page">
+        <footer class="section footer" style="--section-height: 320px; background: #352525">
+          <a
+            class="layer copy wordmark footer-logo"
+            style="
+              left: 64px;
+              top: 24px;
+              width: 270px;
+              height: 112px;
+              color: #ffffff;
+              font-family: 'Cherry Swash';
+              font-size: 77px;
+              font-weight: 700;
+              line-height: 111.65px;
+              letter-spacing: -2px;
+            "
+            href="index.html"
+            >stsetsss</a
+          ><span
+            class="layer copy footer-tagline"
+            style="
+              left: 64px;
+              top: 143px;
+              width: 319px;
+              height: 19px;
+              color: #ffffff;
+              font-family: 'Inter';
+              font-size: 13px;
+              font-weight: 400;
+              line-height: 18.85px;
+              letter-spacing: 0px;
+            "
+            >Базовые вещи на каждый день. Полностью ваши.</span
+          >
+          <div class="footer-column footer-explore">
+            <span
+              class="layer copy footer-label"
+              style="
+                left: 744px;
+                top: 55px;
+                width: 54px;
+                height: 15px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 10px;
+                font-weight: 500;
+                line-height: 14.5px;
+                letter-spacing: 1.2px;
+              "
+              >КАТАЛОГ</span
+            ><a
+              class="layer copy footer-item item-0"
+              style="
+                left: 744px;
+                top: 91px;
+                width: 68px;
+                height: 17px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 17.4px;
+                letter-spacing: 0px;
+              "
+              href="catalog.html"
+              >Все товары</a
+            ><a
+              class="layer copy footer-item item-1"
+              style="
+                left: 744px;
+                top: 123px;
+                width: 148px;
+                height: 17px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 17.4px;
+                letter-spacing: 0px;
+              "
+              href="index.html#customize"
+              >Индивидуальный дизайн</a
+            ><a
+              class="layer copy footer-item item-2"
+              style="
+                left: 744px;
+                top: 155px;
+                width: 33px;
+                height: 17px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 17.4px;
+                letter-spacing: 0px;
+              "
+              href="index.html#story"
+              >О нас</a
+            >
+          </div>
+          <div class="footer-column footer-help">
+            <span
+              class="layer copy footer-label"
+              style="
+                left: 961px;
+                top: 55px;
+                width: 55px;
+                height: 15px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 10px;
+                font-weight: 500;
+                line-height: 14.5px;
+                letter-spacing: 1.2px;
+              "
+              >ПОМОЩЬ</span
+            ><span
+              class="layer copy footer-item item-0"
+              style="
+                left: 961px;
+                top: 91px;
+                width: 56px;
+                height: 17px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 17.4px;
+                letter-spacing: 0px;
+              "
+              >Контакты</span
+            ><span
+              class="layer copy footer-item item-1"
+              style="
+                left: 961px;
+                top: 123px;
+                width: 116px;
+                height: 17px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 17.4px;
+                letter-spacing: 0px;
+              "
+              >Доставка и возврат</span
+            ><span
+              class="layer copy footer-item item-2"
+              style="
+                left: 961px;
+                top: 155px;
+                width: 110px;
+                height: 17px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 17.4px;
+                letter-spacing: 0px;
+              "
+              >Таблица размеров</span
+            >
+          </div>
+          <div class="footer-column footer-social">
+            <span
+              class="layer copy footer-label"
+              style="
+                left: 1215px;
+                top: 55px;
+                width: 100px;
+                height: 15px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 10px;
+                font-weight: 500;
+                line-height: 14.5px;
+                letter-spacing: 1.2px;
+              "
+              >МЫ В СОЦСЕТЯХ</span
+            ><a
+              class="layer copy footer-item item-0"
+              style="
+                left: 1215px;
+                top: 91px;
+                width: 75px;
+                height: 17px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 17.4px;
+                letter-spacing: 0px;
+              "
+              href="https://www.instagram.com/stsetss.s?fqnt=MXFlcjUzeGVoejllcA=="
+              >Instagram</a
+            ><span
+              class="layer copy footer-item item-1"
+              style="
+                left: 1215px;
+                top: 123px;
+                width: 69px;
+                height: 17px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 17.4px;
+                letter-spacing: 0px;
+              "
+              >Pinterest</span
+            ><a
+              class="layer copy footer-item item-2"
+              style="
+                left: 1215px;
+                top: 155px;
+                width: 56px;
+                height: 17px;
+                color: #ffffff;
+                font-family: 'Inter';
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 17.4px;
+                letter-spacing: 0px;
+              "
+              href="https://www.tiktok.com/@by.stsetsss"
+              >TikTok</a
+            >
+          </div>
+          <div
+            class="layer"
+            style="left: 64px; top: 244px; width: 1312px; height: 1px; background: #7c7272"
+          ></div>
+          <span
+            class="layer copy footer-legal legal-1"
+            style="
+              left: 64px;
+              top: 273px;
+              width: 79px;
+              height: 15px;
+              color: #ffffff;
+              font-family: 'Inter';
+              font-size: 10px;
+              font-weight: 400;
+              line-height: 14.5px;
+              letter-spacing: 0px;
+            "
+            >© 2026 stsetsss</span
+          ><span
+            class="layer copy footer-legal legal-2"
+            style="
+              left: 947px;
+              top: 273px;
+              width: 156px;
+              height: 15px;
+              color: #ffffff;
+              font-family: 'Inter';
+              font-size: 10px;
+              font-weight: 400;
+              line-height: 14.5px;
+              letter-spacing: 0px;
+            "
+            >Политика конфиденциальности</span
+          ><span
+            class="layer copy footer-legal legal-3"
+            style="
+              left: 1123px;
+              top: 273px;
+              width: 118px;
+              height: 15px;
+              color: #ffffff;
+              font-family: 'Inter';
+              font-size: 10px;
+              font-weight: 400;
+              line-height: 14.5px;
+              letter-spacing: 0px;
+            "
+            >Условия использования</span
+          ><span
+            class="layer copy footer-legal legal-4"
+            style="
+              left: 1278px;
+              top: 273px;
+              width: 71px;
+              height: 15px;
+              color: #ffffff;
+              font-family: 'Inter';
+              font-size: 10px;
+              font-weight: 400;
+              line-height: 14.5px;
+              letter-spacing: 0px;
+            "
+            >USD / Русский</span
+          >
+        </footer>
+      </div>
+    </div>
+    <dialog class="notice" aria-labelledby="notice-title">
+      <h2 id="notice-title"></h2>
+      <p></p>
+      <form method="dialog"><button>Закрыть</button></form>
+    </dialog>
+  </body>
+</html>
